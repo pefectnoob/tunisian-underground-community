@@ -1,0 +1,6 @@
+# =========================
+# FILE: netlify.toml
+# =========================
+
+[functions]
+  directory = "netlify/functions"
